@@ -93,3 +93,78 @@
 - 5 commits
 - 3 merged pull requests
 - 3 self-reviews
+
+
+## December 7, 2026
+
+### Completed Tasks
+
+- Created the `.dockerignore` file.
+- Updated the `start.sh` script.
+- Built and started the C++ application container.
+- Connected both containers to the same bridge network.
+- Added environment variables to the application container.
+- Added trap and cleanup for startup errors.
+- Created a public Docker Hub repository.
+- Pushed the initial application image to Docker Hub.
+- Updated README.md with Docker instructions.
+- Created and merged Pull Request #14.
+- Completed a self-review.
+- Updated issues and the project board.
+
+### Testing
+
+- Docker build completed successfully.
+- Both containers started successfully.
+- Network communication test passed.
+- Environment variables were checked.
+- Repeated startup test passed.
+- Start, stop and status scripts worked correctly.
+- Database volume was preserved.
+- Error and cleanup test passed.
+- ShellCheck tests passed.
+- Docker Hub push and pull tests passed.
+- Public Docker Hub access was verified.
+
+### Problems and Solutions
+
+- The Ubuntu system date was incorrect. Restarted the time synchronization service.
+- The C++ application closed after printing its message. Used a running container and docker exec to run the application.
+- Tested a startup error in a separate test environment. The cleanup function removed the test containers and network without deleting the database volume.
+
+### What I Learned
+
+- How to connect two Docker containers.
+- How to use trap in Bash scripts.
+- How to handle startup errors.
+- How to build, tag, push and pull Docker images.
+- How to publish an image on Docker Hub.
+
+### Docker Hub
+
+https://hub.docker.com/r/bensuselenpolat/sis-project-app
+
+The initial image supports Linux ARM64.
+
+### Daily Progress
+
+- 4 commits
+- 1 merged pull request
+- 1 self-review
+
+### Week 2 Total Progress
+
+- 9 commits
+- 4 merged pull requests
+- 4 self-reviews
+- Initial Docker Hub image published
+
+### Next Steps
+
+- Implement the C++ database connection using libpqxx.
+- Implement CRUD operations.
+- Complete reset.sh and push.sh.
+- Add input validation and logging.
+- Complete unit and integration tests.
+- Set up GitHub Actions CI.
+- Complete final documentation.
